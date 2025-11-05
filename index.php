@@ -22,7 +22,7 @@
                 </ul>
             </nav>
             <div class="contact">
-                <a href="login.php">Login</a>
+                <a href="authentication/login.php">Login</a>
             </div>
         </div>
     </header>
