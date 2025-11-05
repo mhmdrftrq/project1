@@ -9,7 +9,7 @@
     <div class="register-container">
         <div class="register-header">
             <div class="decorative-line"></div>
-            <h1>Register</h1>
+            <h1>Register Your Account</h1>
             <p>Already have an account? <a href="login.php">Log in now</a></p>
         </div>
         
